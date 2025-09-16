@@ -1,0 +1,13 @@
+{
+  "name": "movie-register",
+  "version": "1.0.0",
+  "description": "A simple app to test Docker volumes",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node init && node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
